@@ -1,0 +1,22 @@
+# dependencias y builds
+node_modules
+dist
+*.tsbuildinfo
+
+# variables de entorno (mantén un .env.example)
+.env
+.env.*
+!.env.example
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+
+# archivos de SO/editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
